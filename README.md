@@ -106,6 +106,7 @@ flowchart LR
   T3 --> T3f["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_8_Комбинаторика'>№8: Количество информации. Комбинаторика</a>"]
   T3 --> T3d["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_14_Системы_счисления'>№14: Системы счисления</a>"]
   T3 --> T3e["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_15_Логические_выражения'>№15: Логические выражения. Числовые условия</a>"]
+  T3 --> T3g["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_17_Числа_из_файла'>№17. Обработка числовой последовательности</a>"]
 
   click T3a "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_2_Таблицы_истинности"
   click T3b "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_5_Исполнитель"
@@ -113,6 +114,7 @@ flowchart LR
   click T3f "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_8_Комбинаторика"
   click T3d "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_14_Системы_счисления"
   click T3e "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_15_Логические_выражения"
+  click T3g "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_17_Числа_из_файла"
 ```
 
 ### 2.3. Офисные приложения
@@ -135,21 +137,7 @@ flowchart LR
   click T2d "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_22_Вычислительные_процессы"
 ```
 
-### 2.4. Python файлы
-
-Чтение и обработка данных из файлов.
-
-```mermaid
-flowchart LR
-  T4["Python файлы"]
-  T4 --> T4a["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_17_Числа_из_файла'>№17: Обработка числовой последовательности</a>"]
-  T4 --> T4b["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_24_Текстовые_файлы'>№24: Обработка символьной информации</a>"]
-
-  click T4a "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_17_Числа_из_файла"
-  click T4b "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_24_Текстовые_файлы"
-```
-
-### 2.5. Python рекурсия
+### 2.4. Python рекурсия
 
 Рекурсивные алгоритмы и динамическое программирование.
 
@@ -165,23 +153,25 @@ flowchart LR
   click T5d "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_23_Исполнитель_графов"
 ```
 
-### 2.6. Python продвинутые алгоритмы
+### 2.5. Python продвинутые алгоритмы
 
 Сложные задачи на оптимизацию и обработку больших данных.
 
 ```mermaid
 flowchart LR
   T6["Python продвинутые алгоритмы"]
+  T6 --> T6a["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_24_Текстовые_файлы'>№24. Обработка символьной информации</a>"]
   T6 --> T6b["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_25_Маски_чисел_и_делители'>№25: Обработка целочисленной информации</a>"]
   T6 --> T6c["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_26_Сортировка'>№26: Сортировка. Обработка целочисленных данных</a>"]
   T6 --> T6d["<a href='https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_27_Анализ_данных'>№27: Анализ данных. Кластеризация</a>"]
 
+  click T6a "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_24_Текстовые_файлы"
   click T6b "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_25_Маски_чисел_и_делители"
   click T6c "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_26_Сортировка"
   click T6d "https://github.com/scharfff/spbpu-inf-course/tree/2027/Задание_27_Анализ_данных"
 ```
 
-### 2.7. Дополнительно, вне ЕГЭ 2027
+### 2.6. Дополнительно, вне ЕГЭ 2027
 
 [Графы. Кратчайший путь и количество путей](https://github.com/scharfff/spbpu-inf-course/tree/2027/Дополнительно_Графы) из проекта КИМ 2027, который не приняли. Полезно для №22, №23 и олимпиад.
 
